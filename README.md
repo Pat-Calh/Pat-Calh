@@ -17,18 +17,20 @@ Previously, I worked as an IT Engineer supporting infrastructure across healthca
 
 **Certification:** HashiCorp Certified: Terraform Associate
 
-## Featured project — [OpsPilot](https://github.com/Pat-Calh/OpsPilot)
+## Featured Project — [OpsPilot](https://github.com/Pat-Calh/OpsPilot)
 
-A local-first infrastructure monitoring and incident management lab that brings together my interests in software engineering, observability, and platform reliability.
+A multi-language infrastructure observability and incident management lab focused on platform reliability, secure software delivery, and operational automation.
 
-- React and TypeScript dashboard backed by FastAPI and SQLite
-- Python and Go telemetry collectors with authenticated ingestion and retry-safe processing
-- Incident simulation, investigation workflows, role-based access, and persistent audit history
-- Automated tests, Docker packaging, and GitHub Actions CI
+- **Full-stack engineering:** React, TypeScript, FastAPI, and SQLite.
+- **Systems engineering:** Python and Go telemetry collectors with authenticated, idempotent ingestion.
+- **Observability:** Host metrics, incident simulation, investigation, and recovery workflows.
+- **DevSecOps:** GitHub Actions, Docker, Trivy, CodeQL, Gitleaks, and Dependabot.
+- **Quality engineering:** Automated API, collector, and Playwright browser regression tests.
+- **Security:** Role-based access, persistent audit history, and locked dependencies.
 
-I'm using this project to deepen my understanding of distributed systems, Go, and reliable application delivery.
+Currently preparing isolated Linux VM verification, with future exploration of Rust, infrastructure as code, and collector performance benchmarking.
 
-[Explore the repository](https://github.com/Pat-Calh/OpsPilot) · [Code walkthrough](https://github.com/Pat-Calh/OpsPilot/blob/main/docs/CODE-WALKTHROUGH.md)
+[Repository](https://github.com/Pat-Calh/OpsPilot) · [Code Walkthrough](https://github.com/Pat-Calh/OpsPilot/blob/main/docs/CODE-WALKTHROUGH.md) · [CI & Security](https://github.com/Pat-Calh/OpsPilot/blob/main/docs/CI-SECURITY.md)
 
 ## Other projects
 
